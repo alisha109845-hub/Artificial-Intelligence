@@ -1,0 +1,9 @@
+### Conclusion – Linear Regression
+
+In this experiment, Linear Regression was implemented using the Student Performance dataset to predict students' final grades (G3). The input features used were G1, G2, studytime, and absences.
+
+The model achieved an R² score of 0.80, with a Mean Absolute Error of 1.31 and a Root Mean Squared Error of 2.04. These results indicate that the model performs reasonably well in predicting students' final grades.
+
+The model was also tested with a new student's data and predicted a final grade of 13.64 out of 20.
+
+Therefore, Linear Regression can be used to estimate students' final academic performance based on their previous grades, study time, and absences.
